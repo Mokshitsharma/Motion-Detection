@@ -1,3 +1,20 @@
+<!-- readme-refresh 2026-11 -->
+<div align="center">
+
+# 🎥 Motion Detection
+
+**Highlights moving objects in a webcam feed**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+
+</div>
+
+## ✨ Highlights
+
+- MOG2 background subtraction
+- Contours drawn around moving objects
+
+<!-- body -->
 Here is a README file for your motion detection project using background subtraction:
 
 ***
@@ -67,3 +84,7 @@ This project is open-source and available under the MIT License.
 ***
 
 This README describes your motion detection project clearly with usage instructions and technical details. Let me know if customization is needed!
+
+---
+
+<div align="center"><sub>Built by <a href="https://github.com/Mokshitsharma">Mokshit Sharma</a> · <a href="https://mokshitsharma27.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/mokshit-sharma-75b5ab305">LinkedIn</a></sub></div>
