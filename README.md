@@ -50,6 +50,10 @@ pip install opencv-python numpy
 python motiondetection.py      # press q to quit
 ```
 
+## Results
+
+Moving people and objects are boxed live on a laptop webcam, while the still background is ignored.
+
 ## Limitations and future work
 
 - Lighting changes and camera shake show up as motion.
