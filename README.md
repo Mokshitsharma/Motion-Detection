@@ -15,76 +15,48 @@
 - Contours drawn around moving objects
 
 <!-- body -->
-Here is a README file for your motion detection project using background subtraction:
 
-***
+## Problem statement
 
-# Motion Detection Using Background Subtraction
+Home and shop owners want to know when something moves in front of a camera, without paying for a commercial
+CCTV analytics service.
 
-This project implements a simple motion detection system using OpenCV. It processes a video file and highlights moving objects by detecting changes in the background.
+## Solution
+
+A Python script that learns the still background of a webcam scene and highlights anything that moves, using
+OpenCV's background subtraction.
 
 ## Features
 
-- Reads video from a file for motion detection
-- Uses OpenCV's MOG2 background subtractor to isolate moving objects
-- Applies thresholds and contour detection to identify significant motion areas
-- Draws bounding boxes around detected moving objects in the video frames
-- Displays processed video in real time
+- Live webcam feed with moving objects boxed.
+- Ignores small changes (contours under 500 px) to cut noise.
+- Shows the foreground mask next to the video.
 
-## Requirements
+## Architecture
 
-- Python 3.x
-- OpenCV (cv2)
-- Numpy
+```
+Webcam frame -> MOG2 background subtractor -> foreground mask -> threshold (200)
+  -> contours -> drop small areas -> bounding boxes on the frame
+```
 
-## Installation
+## Tech stack
 
-Install required libraries with:
+Python, OpenCV, NumPy.
+
+## Setup
 
 ```bash
 pip install opencv-python numpy
+python motiondetection.py      # press q to quit
 ```
 
-## Usage
+## Limitations and future work
 
-1. Modify the script to provide the correct path to the video file:
-
-```python
-cap = cv2.VideoCapture(r"C:\path\to\your\video.mp4")
-```
-
-2. Run the script:
-
-```bash
-python motion_detection.py
-```
-
-3. A window will open showing the video with motion areas highlighted by green rectangles.
-
-4. Press the `q` key to exit the program.
-
-## How It Works
-
-- The MOG2 background subtractor creates a foreground mask by detecting changes between frames.
-- Thresholding converts the mask to a binary image to enhance motion regions.
-- Contours are detected from the binary mask.
-- Small contours (noise) are ignored based on area.
-- Bounding rectangles are drawn around significant contours on the original frame.
-- Frames with highlighted motion are displayed continuously.
-
-## Notes
-
-- Adjust the `contourArea` threshold to filter out noise based on video conditions.
-- Ensure the video file path is correct for the script to work.
-
-## License
-
-This project is open-source and available under the MIT License.
-
-***
-
-This README describes your motion detection project clearly with usage instructions and technical details. Let me know if customization is needed!
+- Lighting changes and camera shake show up as motion.
+- No alerts or recording yet; next step is saving clips and sending a notification when motion starts.
 
 ---
 
 <div align="center"><sub>Built by <a href="https://github.com/Mokshitsharma">Mokshit Sharma</a> · <a href="https://mokshitsharma27.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/mokshit-sharma-75b5ab305">LinkedIn</a></sub></div>
+
+<!-- 8-layer --><!-- 8-layer-body -->
